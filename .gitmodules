@@ -1,9 +1,0 @@
-[submodule "scoop-bucket"]
-	path = scoop-bucket
-	url = git@github.com:nihilok/scoop-bucket.git
-[submodule "homebrew-tap"]
-	path = homebrew-tap
-	url = git@github.com:nihilok/homebrew-tap.git
-[submodule "aur-pkgbuild"]
-	path = aur-pkgbuild
-	url = git@github.com:nihilok/aur-pkgbuild.git
